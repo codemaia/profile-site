@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dra. Flávia Gusmão — Pediatria e Gastropediatria</title>
+    <meta
+      name="description"
+      content="Consultório de Pediatria e Gastropediatria — atendimento humanizado, escuta atenta e abordagem individualizada."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind via CDN (play) for quick preview; replace with a build step in production -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui"] },
+          extend: {
+            colors: {
+              primary: "#44B6B1", // extraído do site
+              ink: "#0f172a",
+            },
+            boxShadow: {
+              soft: "0 6px 24px rgba(2, 6, 23, 0.06)",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .glass {
+        backdrop-filter: blur(8px);
+        background: rgba(255, 255, 255, 0.6);
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-ink">
+    <!-- Navbar -->
+    <header
+      class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 py-3 flex items-center justify-between"
+      >
+        <a href="#top" class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-2xl bg-primary/10 grid place-items-center"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-6 h-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+            >
+              <path d="M12 2C8 2 5 5 5 9c0 7 7 13 7 13s7-6 7-13c0-4-3-7-7-7z" />
+              <circle cx="12" cy="9" r="3" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <p class="font-semibold text-slate-900">Dra. Flávia Gusmão</p>
+            <p class="text-xs text-slate-500">Pediatria & Gastropediatria</p>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#servicos" class="hover:text-primary">Serviços</a>
+          <a href="#sobre" class="hover:text-primary">Sobre</a>
+          <a href="#depoimentos" class="hover:text-primary">Depoimentos</a>
+          <a href="#contato" class="hover:text-primary">Contato</a>
+        </nav>
+        <a
+          href="https://wa.me/5511930289878"
+          target="_blank"
+          class="px-4 py-2 rounded-xl bg-primary text-white font-medium shadow-soft hover:opacity-90"
+        >
+          Agendar no WhatsApp
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="top" class="relative overflow-hidden">
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-primary/10 via-teal-100/40 to-white"
+      ></div>
+      <div
+        class="relative max-w-7xl mx-auto px-4 md:px-6 lg:px-8 pt-12 pb-16 grid md:grid-cols-2 gap-8 items-center"
+      >
+        <div>
+          <h1
+            class="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight"
+          >
+            Consultório de <span class="text-primary">Pediatria</span> e
+            <span class="text-primary">Gastropediatria</span>
+          </h1>
+          <p class="mt-4 text-slate-600 text-lg">
+            Atendimento humanizado, escuta atenta e abordagem individualizada
+            para o cuidado integral da saúde infantil.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a
+              href="tel:+5511930289878"
+              class="px-4 py-2 rounded-xl bg-slate-900 text-white font-medium hover:bg-slate-800"
+              >Ligar</a
+            >
+            <a
+              href="https://instagram.com/draflaviagusmao.ped"
+              target="_blank"
+              class="px-4 py-2 rounded-xl ring-1 ring-slate-300 hover:bg-white/60"
+              >Instagram</a
+            >
+            <a
+              href="#contato"
+              class="px-4 py-2 rounded-xl ring-1 ring-slate-300 hover:bg-white/60"
+              >Como chegar</a
+            >
+          </div>
+          <div
+            class="mt-6 p-4 bg-white rounded-2xl border border-slate-200 shadow-soft"
+          >
+            <p class="text-sm text-slate-700">
+              <strong>Endereço:</strong> Rua Conselheiro Brotero, 1539 - Cj 51 -
+              Centro Médico Higienópolis - São Paulo/SP
+            </p>
+          </div>
+        </div>
+        <div class="relative">
+          <div
+            class="absolute -inset-4 rounded-3xl bg-primary/20 blur-2xl"
+          ></div>
+          <img
+            src="https://static.wixstatic.com/media/aa8c83_92cd9952627e47099ca625d4ad7e3396~mv2.png/v1/fill/w_704,h_870,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_20250522_000050_215.png"
+            alt="Dra. Flávia Gusmão"
+            class="relative w-full max-w-md mx-auto rounded-3xl shadow-soft border border-white/60"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-16">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
+        <div class="flex items-end justify-between mb-8">
+          <h2 class="text-2xl md:text-3xl font-bold">Serviços</h2>
+          <a
+            href="https://wa.me/5511930289878"
+            class="text-primary hover:underline"
+            >Agende uma consulta</a
+          >
+        </div>
+        <div class="grid md:grid-cols-2 gap-6">
+          <article
+            class="p-6 bg-white border border-slate-200 rounded-2xl shadow-soft"
+          >
+            <h3 class="text-xl font-semibold">Consulta de Pediatria</h3>
+            <p class="mt-2 text-slate-600">
+              Consulta cuidadosa para seus pequenos — foco no bem‑estar,
+              acolhimento e orientação familiar.
+            </p>
+            <!-- <a class="inline-block mt-4 text-sm text-primary hover:underline" href="https://www.draflaviagusmao.com.br/service-page/consulta-de-pediatria" target="_blank" rel="noopener">Saiba mais</a> -->
+          </article>
+          <article
+            class="p-6 bg-white border border-slate-200 rounded-2xl shadow-soft"
+          >
+            <h3 class="text-xl font-semibold">Consulta de Gastropediatria</h3>
+            <p class="mt-2 text-slate-600">
+              Avaliação e tratamento de distúrbios digestivos infantis: refluxo,
+              alergias alimentares, constipação, doença celíaca e mais.
+            </p>
+            <!-- <a
+              class="inline-block mt-4 text-sm text-primary hover:underline"
+              href="https://www.draflaviagusmao.com.br/service-page/consulta-de-gastropediatria"
+              target="_blank"
+              rel="noopener"
+              >Saiba mais</a
+            > -->
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="py-16 bg-white">
+      <div
+        class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 grid md:grid-cols-2 gap-8 items-start"
+      >
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold">Sobre a Dra. Flávia</h2>
+          <div class="prose prose-slate mt-4">
+            <p>
+              Dra. Flávia Gusmão é médica pediatra e gastropediatra, dedicada ao
+              cuidado integral da saúde infantil. Formada pela Universidade
+              Federal do Estado do Pará (UFPA), com residência em Pediatria na
+              FSCMPA e subespecialização em Gastroenterologia Pediátrica na
+              EPM‑UNIFESP.
+            </p>
+            <p>
+              Atua no diagnóstico e tratamento de doenças gastrointestinais
+              infantis (refluxo, alergias alimentares, constipação crônica,
+              doença celíaca, DII, entre outras) com abordagem humanizada,
+              escuta atenta e foco no desenvolvimento saudável das crianças.
+            </p>
+          </div>
+        </div>
+        <div class="p-6 bg-slate-100 rounded-2xl border border-slate-200">
+          <ul class="space-y-3 text-slate-700">
+            <li>
+              <strong>Formação:</strong> UFPA • Residência FSCMPA • Subesp.
+              Gastro Pediátrica EPM‑UNIFESP
+            </li>
+            <li><strong>Atendimento:</strong> Pediatria • Gastropediatria</li>
+            <li><strong>Contato:</strong> (11) 93028‑9878</li>
+            <li>
+              <strong>Redes:</strong>
+              <a
+                class="text-primary hover:underline"
+                href="https://instagram.com/draflaviagusmao.ped"
+                target="_blank"
+                >@draflaviagusmao.ped</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos 
+    <section id="depoimentos" class="py-16">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
+        <h2 class="text-2xl md:text-3xl font-bold">Depoimentos</h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <figure
+            class="p-6 bg-white border border-slate-200 rounded-2xl shadow-soft"
+          >
+            <blockquote class="text-slate-700">
+              “Estamos muito satisfeitos com o atendimento prestado pela Flávia.
+              Sempre que precisamos, ela está prontamente disponível.”
+            </blockquote>
+            <figcaption class="mt-4 text-sm text-slate-500">
+              — Débora Vasconcelos
+            </figcaption>
+          </figure>
+          <figure
+            class="p-6 bg-white border border-slate-200 rounded-2xl shadow-soft"
+          >
+            <blockquote class="text-slate-700">
+              “Recomendo a Dra. Flávia a todos os pais que buscam atendimento
+              médico de qualidade e confiança.”
+            </blockquote>
+            <figcaption class="mt-4 text-sm text-slate-500">
+              — Aline Beatriz
+            </figcaption>
+          </figure>
+          <figure
+            class="p-6 bg-white border border-slate-200 rounded-2xl shadow-soft"
+          >
+            <blockquote class="text-slate-700">
+              “Profissional exemplar, sempre garantindo o bem‑estar das
+              crianças. Estamos muito felizes.”
+            </blockquote>
+            <figcaption class="mt-4 text-sm text-slate-500">
+              — Carla Oliveira
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+                -->
+    <!-- CTA -->
+    <section class="py-12">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
+        <div
+          class="p-6 md:p-8 bg-gradient-to-r from-primary to-teal-400 text-white rounded-3xl shadow-soft flex flex-col md:flex-row items-center justify-between gap-4"
+        >
+          <div>
+            <h3 class="text-xl md:text-2xl font-semibold">
+              Agende uma consulta
+            </h3>
+            <p class="text-white/90">
+              Atendimento acolhedor e especializado para o seu filho.
+            </p>
+          </div>
+          <div class="flex gap-3">
+            <a
+              href="https://wa.me/5511930289878"
+              target="_blank"
+              class="px-4 py-2 rounded-xl bg-white text-ink font-semibold hover:bg-white/90"
+              >WhatsApp</a
+            >
+            <a
+              href="tel:+5511930289878"
+              class="px-4 py-2 rounded-xl ring-1 ring-white/60"
+              >Ligar</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato / Mapa -->
+    <section id="contato" class="py-16 bg-white">
+      <div
+        class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 grid md:grid-cols-2 gap-8"
+      >
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold">Contato</h2>
+          <p class="mt-2 text-slate-700">
+            Telefone:
+            <a class="text-primary hover:underline" href="tel:+5511930289878"
+              >(11) 93028‑9878</a
+            >
+          </p>
+          <p class="text-slate-700">
+            Instagram:
+            <a
+              class="text-primary hover:underline"
+              href="https://instagram.com/draflaviagusmao.ped"
+              target="_blank"
+              >@draflaviagusmao.ped</a
+            >
+          </p>
+          <p class="mt-4 text-slate-700">
+            <strong>Endereço:</strong><br />Rua Conselheiro Brotero, 1539 - Cj
+            51<br />Centro Médico Higienópolis - São Paulo/SP
+          </p>
+        </div>
+        <div
+          class="rounded-2xl overflow-hidden border border-slate-200 shadow-soft h-[320px]"
+        >
+          <iframe
+            title="Mapa"
+            width="100%"
+            height="100%"
+            style="border: 0"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Rua%20Conselheiro%20Brotero,%201539%20-%20Cj%2051%20-%20Centro%20M%C3%A9dico%20Higien%C3%B3polis%20-%20S%C3%A3o%20Paulo/SP&output=embed"
+          >
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 bg-slate-900 text-slate-200">
+      <div
+        class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 grid md:grid-cols-2 gap-8 items-center"
+      >
+        <p>
+          © 2025 Consultório Pediátrico e Gastro Pediátrico
+          <strong>Dra. Flávia Gusmão</strong>
+        </p>
+        <div class="flex gap-4 md:justify-end">
+          <a
+            href="https://wa.me/5511930289878"
+            target="_blank"
+            class="hover:text-white"
+            aria-label="WhatsApp"
+            >WhatsApp</a
+          >
+          <a
+            href="https://instagram.com/draflaviagusmao.ped"
+            target="_blank"
+            class="hover:text-white"
+            aria-label="Instagram"
+            >Instagram</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
